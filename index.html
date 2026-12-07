@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IncubaTrack — Gestion de l'incubation entrepreneuriale</title>
+    <meta
+      name="description"
+      content="Plateforme institutionnelle de gestion de l'incubation et de suivi des parcours entrepreneuriaux."
+    />
+    <meta property="og:title" content="IncubaTrack — Gestion de l'incubation entrepreneuriale" />
+    <meta
+      property="og:description"
+      content="Plateforme institutionnelle de gestion de l'incubation et de suivi des parcours entrepreneuriaux."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('incubatrack_theme') || 'light';
+          var isDark =
+            saved === 'dark' ||
+            (saved === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F0F1F3] text-[#181C22] dark:bg-[#17191D] dark:text-[#F1F4F8] antialiased selection:bg-[#426B78]/20">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
